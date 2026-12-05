@@ -1,0 +1,548 @@
+.tn-auth-split {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  min-height: 100vh;
+  background: #FFFFFF;
+}
+
+/* Left Dark Navy Panel */
+.tn-auth-left {
+  background: #111D35;
+  color: #FFFFFF;
+  padding: 40px 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.tn-auth-brand-copy {
+  margin-top: 56px;
+}
+
+.tn-auth-eyebrow-light {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #A5B4FC;
+  margin-bottom: 14px;
+}
+
+.tn-auth-brand-copy h1 {
+  font-size: 34px;
+  line-height: 1.18;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #FFFFFF;
+  margin-bottom: 14px;
+}
+
+.tn-auth-brand-copy p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #94A3B8;
+  max-width: 360px;
+}
+
+.tn-auth-signal-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px 22px;
+}
+
+.tn-auth-signal-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #E2E8F0;
+  margin-bottom: 18px;
+}
+
+.tn-sparkle {
+  color: #818CF8;
+}
+
+.tn-auth-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tn-auth-bar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #CBD5E1;
+  margin-bottom: 6px;
+}
+
+.tn-auth-bar-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.tn-auth-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: #4F46E5;
+}
+
+.tn-auth-bar-fill.green {
+  background: #10B981;
+}
+
+.tn-auth-signal-footer {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #94A3B8;
+}
+
+.tn-auth-signal-footer strong {
+  font-size: 16px;
+  color: #34D399;
+}
+
+/* Right White Form Panel */
+.tn-auth-right {
+  background: #FFFFFF;
+  padding: 28px 48px 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tn-auth-right-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 36px;
+}
+
+.tn-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #68758B;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.tn-back-link:hover {
+  color: #111D35;
+}
+
+.tn-help-link {
+  font-size: 13px;
+  color: #68758B;
+}
+
+.tn-help-link button {
+  background: none;
+  border: none;
+  color: #4F46E5;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.tn-help-link button:hover {
+  text-decoration: underline;
+}
+
+.tn-auth-form-container {
+  max-width: 520px;
+  width: 100%;
+  margin: auto 0;
+}
+
+.tn-auth-eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #4F46E5;
+  margin-bottom: 10px;
+}
+
+.tn-auth-title {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #111D35;
+  margin-bottom: 8px;
+}
+
+.tn-auth-subtitle {
+  font-size: 15px;
+  color: #68758B;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+/* Role Switcher & Role Pill */
+.tn-role-tabs {
+  display: inline-flex;
+  background: #F7F9FC;
+  border: 1px solid #E5E9F0;
+  padding: 4px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  gap: 4px;
+}
+
+.tn-role-tab {
+  padding: 7px 16px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #68758B;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.tn-role-tab.active {
+  background: #FFFFFF;
+  color: #4F46E5;
+  box-shadow: 0 1px 3px rgba(17, 29, 53, 0.08);
+}
+
+.tn-role-pill-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.tn-role-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #EFEEFF;
+  color: #4F46E5;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+.tn-role-pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #4F46E5;
+}
+
+.tn-change-role-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4F46E5;
+  text-decoration: none;
+}
+
+.tn-change-role-link:hover {
+  text-decoration: underline;
+}
+
+/* Google SSO + Divider */
+.tn-google-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 16px;
+  background: #FFFFFF;
+  border: 1px solid #E5E9F0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111D35;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.tn-google-btn:hover {
+  background: #F7F9FC;
+  border-color: #CBD5E1;
+}
+
+.tn-auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+  color: #68758B;
+  font-size: 12px;
+}
+
+.tn-auth-divider::before,
+.tn-auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #E5E9F0;
+}
+
+/* Form Inputs */
+.tn-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tn-form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.tn-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tn-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111D35;
+}
+
+.tn-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.tn-field input,
+.tn-field select {
+  width: 100%;
+  padding: 10px 13px;
+  border: 1px solid #E5E9F0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #111D35;
+  background: #FFFFFF;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tn-field input.has-eye {
+  padding-right: 40px;
+}
+
+.tn-field input::placeholder {
+  color: #94A3B8;
+}
+
+.tn-field input:focus,
+.tn-field select:focus {
+  outline: none;
+  border-color: #4F46E5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.tn-eye-btn {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  color: #68758B;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+
+.tn-eye-btn:hover {
+  color: #111D35;
+}
+
+.tn-form-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.tn-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #68758B;
+  cursor: pointer;
+}
+
+.tn-checkbox-label input {
+  width: 15px;
+  height: 15px;
+  accent-color: #4F46E5;
+}
+
+.tn-forgot-link {
+  background: none;
+  border: none;
+  color: #4F46E5;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tn-forgot-link:hover {
+  text-decoration: underline;
+}
+
+.tn-helper-text {
+  font-size: 12px;
+  color: #68758B;
+  margin-top: -4px;
+}
+
+.tn-submit-btn {
+  width: 100%;
+  padding: 12px 18px;
+  background: #4F46E5;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.15s ease;
+  margin-top: 4px;
+}
+
+.tn-submit-btn:hover:not(:disabled) {
+  background: #4338CA;
+}
+
+.tn-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tn-auth-footer {
+  margin-top: 22px;
+  font-size: 13px;
+  color: #68758B;
+}
+
+.tn-auth-footer a {
+  color: #4F46E5;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tn-auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Role Selection Cards (Frame 5) */
+.tn-role-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.tn-role-select-card {
+  border: 1px solid #E5E9F0;
+  border-radius: 12px;
+  padding: 22px;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+}
+
+.tn-role-select-card.selected {
+  background: #F7F6FF;
+  border-color: #4F46E5;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.08);
+}
+
+.tn-role-select-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  background: #EFEEFF;
+  color: #4F46E5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.tn-role-select-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #111D35;
+  margin-bottom: 4px;
+}
+
+.tn-role-select-sub {
+  font-size: 13px;
+  color: #68758B;
+  margin-bottom: 16px;
+}
+
+.tn-role-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tn-role-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.4;
+}
+
+.tn-role-checklist li svg {
+  color: #13795B;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 960px) {
+  .tn-auth-split {
+    grid-template-columns: 1fr;
+  }
+
+  .tn-auth-left {
+    display: none;
+  }
+
+  .tn-auth-right {
+    padding: 24px 20px;
+  }
+
+  .tn-role-cards,
+  .tn-form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}

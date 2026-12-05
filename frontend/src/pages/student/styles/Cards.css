@@ -1,0 +1,188 @@
+/* Shared TalentNexus Workspace Cards & Grids */
+.tn-workspace-main {
+  transition: margin-left 0.25s ease;
+  padding: 24px 32px 48px;
+  background: #F7F9FC;
+  min-height: 100vh;
+}
+
+.tn-page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.tn-page-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #111D35;
+  margin: 0 0 6px;
+}
+
+.tn-page-header p {
+  font-size: 14.5px;
+  color: #68758B;
+  margin: 0;
+}
+
+/* 4-Column KPI Grid */
+.cards-container,
+.tn-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.tn-kpi-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E9F0;
+  border-radius: 12px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tn-kpi-card:hover {
+  border-color: #CBD5E1;
+  box-shadow: 0 4px 16px rgba(17, 29, 53, 0.04);
+}
+
+.tn-kpi-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #68758B;
+}
+
+.tn-kpi-value {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #111D35;
+}
+
+.tn-kpi-sub {
+  font-size: 12.5px;
+  color: #68758B;
+}
+
+.tn-kpi-sub.positive {
+  color: #13795B;
+  font-weight: 600;
+}
+
+/* 2-Column Overview Split */
+.tn-overview-split {
+  display: grid;
+  grid-template-columns: 1fr 1.65fr;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.tn-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E9F0;
+  border-radius: 12px;
+  padding: 22px 24px;
+}
+
+.tn-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.tn-card-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111D35;
+  margin: 0;
+}
+
+.tn-card-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4F46E5;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tn-card-link:hover {
+  text-decoration: underline;
+}
+
+.tn-skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.tn-skill-pill {
+  background: #F7F9FC;
+  border: 1px solid #E5E9F0;
+  color: #111D35;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.tn-skill-pill.indigo {
+  background: #EFEEFF;
+  border-color: #E0E7FF;
+  color: #4F46E5;
+  font-weight: 600;
+}
+
+.tn-progress-track {
+  height: 7px;
+  background: #E5E9F0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.tn-progress-fill {
+  height: 100%;
+  background: #4F46E5;
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+/* Dashboard Bottom Grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 1100px) {
+  .cards-container,
+  .tn-kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tn-overview-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .cards-container,
+  .tn-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tn-page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

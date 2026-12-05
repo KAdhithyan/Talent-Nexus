@@ -1,0 +1,115 @@
+:root {
+  --tn-navy: #111D35;
+  --tn-indigo: #4F46E5;
+  --tn-indigo-hover: #4338CA;
+  --tn-muted: #68758B;
+  --tn-line: #E5E9F0;
+  --tn-bg: #F7F9FC;
+  --tn-pale: #EFEEFF;
+  --tn-green: #13795B;
+  --tn-green-bg: #E6F4F0;
+  --tn-amber: #B45309;
+  --tn-amber-bg: #FEF3C7;
+  --tn-red: #DC2626;
+  --tn-red-bg: #FEF2F2;
+  --tn-white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--tn-bg);
+  color: var(--tn-navy);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+/* Shared Utility Buttons */
+.tn-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--tn-indigo);
+  color: #FFFFFF;
+  border: 1px solid var(--tn-indigo);
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+}
+
+.tn-btn-primary:hover:not(:disabled) {
+  background: var(--tn-indigo-hover);
+  border-color: var(--tn-indigo-hover);
+}
+
+.tn-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tn-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #FFFFFF;
+  color: var(--tn-navy);
+  border: 1px solid var(--tn-line);
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.tn-btn-secondary:hover:not(:disabled) {
+  background: var(--tn-bg);
+  border-color: #CBD5E1;
+}
+
+.tn-badge-match {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--tn-green-bg);
+  color: var(--tn-green);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.tn-badge-pale {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--tn-pale);
+  color: var(--tn-indigo);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
